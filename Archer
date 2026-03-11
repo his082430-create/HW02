@@ -1,0 +1,79 @@
+//Main.c
+
+#pragma once
+#include "player.h"
+
+class Archer #pragma once
+#include <string>
+    using namespace std;
+
+class Player {
+public:
+    #int Archer(string nickname);
+
+    #inculde virtual void attack() = 0;
+};
+    void Player:: printPlayerStatus();
+
+    // getter 함수
+    string getJobName();
+    string getNickname();
+    int getLevel();
+    int getHP();
+    int getMP();
+    int getPower();
+    int getDefence();
+    int getAccuracy();
+    int getSpeed();
+
+    // setter 함수
+    void setNickname(string nickname);
+    void setHP(int HP);
+    void setMP(int MP);
+    void setPower(int power);
+    void setDefence(int defence);
+    void setAccuracy(int accuracy);
+    void setSpeed(int speed);
+
+protected:
+    string job_name;
+    string nickname;
+    int level;
+    int HP;
+    int MP;
+    int power;
+    int defence;
+    int accuracy;
+    int speed;
+}; 
+{
+public:
+    Warrior(string nickname);
+    void attack() override;
+};
+#include "archer.h"
+#include <iostream>
+using namespace std;
+
+void Player::printPlayerStatus() {
+    cout << "------------------------------------" << endl;
+    cout << "* 현재 능력치" << endl;
+    cout << "닉네임: " << nickname << endl;
+    cout << "Lv. " << level << endl;
+    cout << "HP: " << HP << endl;
+    cout << "MP: " << MP << endl;
+    cout << "공격력: " << power << endl;
+    cout << "방어력: " << defence << endl;
+    cout << "정확도: " << accuracy << endl;
+    cout << "속도: " << speed << endl;
+    cout << "------------------------------------" << endl;
+}
+  {
+    job_name = "궁수";
+    cout << "* 궁수로 전직하였습니다." << endl;
+    HP = 80;
+}
+
+void Warrior::attack() {
+    cout << "* 화살을 활에 넣고 쏜다." << endl;
+}
